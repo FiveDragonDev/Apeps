@@ -1,5 +1,5 @@
 ﻿using Assets.Scripts.Interactables.Core;
-using Assets.Scripts.Player.Input.InputContext;
+using Assets.Scripts.Player.Input;
 using System;
 using UnityEngine;
 

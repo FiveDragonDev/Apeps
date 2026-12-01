@@ -1,4 +1,4 @@
-﻿using Assets.Scripts.Player.Input.InputContext;
+﻿using Assets.Scripts.Player.Input;
 using Assets.Scripts.Player.Movement.Sensors;
 using UnityEngine;
 

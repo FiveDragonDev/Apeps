@@ -1,6 +1,3 @@
-using Assets.Scripts.Player.Input.Actions;
-using Assets.Scripts.Player.Input.InputContext;
-using Assets.Scripts.Player.Input.Internal;
 using UnityEngine;
 
 namespace Assets.Scripts.Player.Input

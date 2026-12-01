@@ -1,4 +1,4 @@
-﻿using Assets.Scripts.Player.Input.InputContext;
+﻿using Assets.Scripts.Player.Input;
 using Assets.Scripts.Weapons.Base;
 using Assets.Scripts.Weapons.Base.Components;
 using UnityEngine;
